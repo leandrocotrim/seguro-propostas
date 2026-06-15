@@ -1,0 +1,35 @@
+# Build
+bin/
+obj/
+publish/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+*.DS_Store
+
+# NuGet
+*.nupkg
+.nuget/
+packages/
+
+# Secrets (nunca versionar)
+appsettings.Development.json
+*.env
+.env
+
+# EF Core snapshots temporários (mantemos os gerados)
+# Migrations são versionadas — não ignorar
+
+# Test results
+TestResults/
+coverage/
+*.trx
+*.xml
+
+# Docker
+.dockerignore
